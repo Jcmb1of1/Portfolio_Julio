@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --cor_header: #1C1C1C;
+    --fonte_texto: "Tiny5 Duo";
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    border-bottom: 1px solid transparent;
+    font-family: var(--fonte_texto);
+    font-size: 15px;
+}
+
+nav a:hover{
+    border-bottom-color: white;
+}
+
+nav{
+    display: flex;
+    gap: 100px;
+}
+
+header{
+    margin-top: 30px;
+    background-color: var(--cor_header);
+    padding: 12px 70px;
+    border-radius: 40px;
+    max-width: fit-content;
+    margin-inline: auto;
+}
+
+.ultimo_p{
+    color: black;
+    margin-bottom: 100px;
+    margin-inline: auto;
+    max-width: fit-content;
+    font-size: 15px;
+    margin-top: 100px;
+    font-family: "Redaction 50";
+}
+
+.atual{
+    border-bottom-color: white;
+}
+
+body{
+    background: #F0EFEC;
+}
+
+.conteudo{
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    margin-top: 150px;
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+.conteudo p{
+    font-size: 20px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    max-width: 850px;
+    font-family: "Redaction 50";
+    color: black;
+}
+
+.conteudo h1{
+    max-width: fit-content;
+    margin-inline: auto;
+    font-size: 95px;
+    font-family: var(--fonte_texto);
+}
+
+.conteudo h2{
+    font-size: 95px;
+    margin-top: 70px;
+    font-family: var(--fonte_texto);
+}
+
+.motivo{
+    max-width: fit-content;
+    margin-inline: auto;
+}
+
