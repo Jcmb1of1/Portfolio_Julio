@@ -15,6 +15,8 @@ nav a {
     color: white;
     cursor: pointer;
     border-bottom: 1px solid transparent;
+    font-family: var(--fonte_texto);
+    font-size: 15px;
 }
 
 nav a:hover{
@@ -28,13 +30,13 @@ nav a:hover{
 nav{
     display: flex;
     justify-content: center;
-    gap: 45px;
+    gap: 100px;
 }
 
 header{
     margin-top: 30px;
     background-color: var(--cor_header);
-    padding: 10px 70px;
+    padding: 12px 70px;
     border-radius: 40px;
     max-width: fit-content;
     margin-inline: auto;
@@ -77,3 +79,18 @@ header{
     margin-top: 150px;
 }
 
+.conteudo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+}
+
+.sobre.mim{
+    color: black;
+    margin-inline: auto;
+    max-height: fit-content;
+    max-width: 600px;
+    font-family: var(--fonte_texto);
+}
